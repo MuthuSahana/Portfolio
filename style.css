@@ -525,12 +525,16 @@ html[data-theme="dark"] .contact-section { background: #120d10; }
   .hero-title { font-size: 3.8rem; }.hero-intro { font-size: 1.2rem; }.hero-summary { font-size: 1.08rem; }.portrait-stage { min-height: 370px; }.portrait-frame { width: 280px; }.portrait-note { right: 0; }.gallery-grid { columns: 1; }.achievement-grid { grid-template-columns: 1fr; }.certificate-card { min-height: 250px; }.certificate-card img { height: 170px; }.section-heading h2 { font-size: 3.4rem; }.timeline-item { grid-template-columns: 70px 1fr; padding-left: 22px; }.timeline-year { font-size: 1.65rem; }.about-portrait { max-width: 84%; }.project-visual { height: 230px; }.mock-mark { font-size: 1.6rem; }
 }
 
-@media (min-width: 901px) and (max-width: 1100px) {
-  .nav-shell { width: calc(100% - 16px); gap: 8px; padding: 0 12px; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .nav-shell { width: calc(100% - 32px); gap: 4px; padding: 0 6px; }
   .nav-toggle { display: none; }
-  .theme-toggle { order: 0; width: 78px; }
-  .theme-orb { width: 32px; }
-  html[data-theme="dark"] .theme-orb { transform: translateX(38px); }
+  .brand { gap: 6px; }
+  .brand-monogram { width: 40px; height: 40px; }
+  .brand-name { font-size: .98rem; }
+  .theme-toggle { order: 0; width: 68px; height: 42px; }
+  .theme-orb { width: 30px; height: 30px; }
+  html[data-theme="dark"] .theme-orb { transform: translateX(30px); }
+  .theme-label { font-size: .58rem; }
   .nav-links {
     position: static;
     inset: auto;
@@ -546,12 +550,12 @@ html[data-theme="dark"] .contact-section { background: #120d10; }
   .nav-links.open { transform: none; }
   .nav-links a {
     min-width: auto;
-    min-height: 42px;
-    padding: 10px 2px;
+    min-height: 38px;
+    padding: 8px 1px;
     font-family: inherit;
-    font-size: .72rem;
+    font-size: .65rem;
     text-transform: uppercase;
-    letter-spacing: .025em;
+    letter-spacing: .015em;
   }
 }
 
